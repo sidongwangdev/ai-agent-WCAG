@@ -1,5 +1,5 @@
 {
-  "name": "wcag-test-agent",
+  "name": "ai-agent-wcag",
   "version": "1.0.0",
   "description": "A web agent to test WCAG conformance using Playwright and Axe",
   "main": "server/server.js",
